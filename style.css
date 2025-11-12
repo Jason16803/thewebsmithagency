@@ -1,0 +1,436 @@
+/* ===========================
+   CLIENT BRAND QUICK-EDIT
+   Change ONLY these values
+=========================== */
+/*
+:root
+  --primary: #1B263B;    /* main brand color 
+  --secondary: #415A77;  /* soft supporting color 
+  --accent: #F6AE2D;     /* highlight color 
+  --accent-strong: #F26419; /* button & CTA highlight 
+  
+  --text-light: #F9FAFB;
+  --text-dark: #1A1A1A;
+  --background-dark: #0D1117;
+  --background-light: #F7F7F7;
+}*/
+
+/* Imports */
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Grenze:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Montserrat:wght@400;500;600;700;800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Color Variables */
+:root{
+  /* Core Brand (Dark Default) */
+  --primary: #1B263B;   /* Deep slate/navy */
+  --secondary: #415A77; /* Soft steel blue */
+  --accent: #F6AE2D;    /* Your yellow highlight */
+  --accent-strong: #F26419; /* Warm highlight for buttons */
+  
+  /* Text + Background */
+  --text-light: #F9FAFB;
+  --text-dark: #1A1A1A;
+  --background-dark: #0D1117;
+  --background-light: #F7F7F7;
+
+}
+html{
+  scroll-behavior: smooth;
+}
+/* General styles */
+body {
+  font-family: 'Raleway', sans-serif;
+  background: var(--background-dark);
+  color: var(--text-light);
+  margin: 0;
+  padding: 0;
+}
+/* All major headings switch to Montserrat */
+h1, h2, h3, h4, h5, h6,
+nav .logo,
+.package h3,
+#packages h2,
+#about h2,
+#contact h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+/* Nav Styles */
+nav{
+  background-color: var(--primary);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo a{
+  text-decoration: none;
+  color: var(--text-light);
+  font-size: 1.5rem;
+}
+nav ul{
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a{
+  font-family: 'montserrat', sans-serif;
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+nav ul li a:hover{
+  color: var(--accent);
+}
+.logo{
+  font-family: 'Fugaz One', cursive;
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+/* Hero Styles: the image should cover the entire section and be centered */
+/* The main content should have a dark background overlay for better readability of the text content*/
+#hero{
+  background: url('IMG/shutterstock_1918015178-Converted.png') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+#hero::before{
+  content: '';
+  position: absolute;
+  width: 50vw;
+  height: 50vh;
+  background-color: rgba(0, 0, 0, 0.842);
+  z-index: 1;
+  border-radius: 30px;
+}
+#hero .hero-content{
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+}
+#hero .hero-content h1{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.25;
+  width: 50vw;
+}
+#hero .hero-content p{
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+#hero .hero-content .btn{
+  background-color: var(--accent-strong);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+}
+/* Packages Styles */
+#packages{
+  padding: 4rem 2rem;
+  background-color: var(--secondary);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  gap: 2rem;
+}
+#packages h2{
+  grid-area: 1/ 1/ 2/ 4;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-family: 'Fugaz One', cursive;
+  font-size: 2.5rem;
+  opacity: 0.9;
+  border-radius: 10px;
+  border: 2px solid var(--accent);
+  background: url('IMG/code-944499_1280.jpg') no-repeat center center/cover;
+  color: white;
+}
+#basic-pkg { grid-area: 2 / 1 / 4 / 2; }
+#standard-pkg { grid-area: 2 / 2 / 4 / 3; }
+#premium-pkg { grid-area: 2 / 3 / 4 / 4; }
+.package {
+  background: var(--secondary);
+  border-radius: 14px;
+  padding: 2rem 1.4rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  width: 100%;
+  max-width: 360px;
+  margin: auto;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.package:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+.package .price{
+  color: var(--accent-strong);
+}
+.package h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: var(--accent);
+}
+.package p{
+  color: var(--text-dark);
+}
+.package ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.09);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  color: var(--text-light);
+  text-align: left;
+  max-width: 260px;
+  margin: 1.2rem auto;
+  line-height: 1.45;
+}
+.package ul li{
+  margin: 0.5rem 0;
+  color: var(--text-dark);
+  font-size: 1.1rem;
+  font-weight: 600;
+  gap: 0.5rem;
+}
+.price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+  margin-top: 1rem;
+}
+
+.maintenance {
+  font-size: 1rem;
+  margin-top: 0.2rem;
+  font-weight: 500;
+  color: var(--text-light);
+  opacity: 0.85;
+}
+
+.select-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: var(--accent-strong);
+  color: var(--text-light);
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.select-btn:hover {
+  background: var(--accent);
+  cursor: pointer;
+  border: 1px solid var(--text-dark);
+  color: var(--text-dark);
+}
+#standard-pkg {
+  border: 2px solid var(--accent);
+  transform: scale(1.03);
+}
+#standard-pkg:hover {
+  transform: scale(1.06);
+}
+.package-badge {
+  background: var(--accent);
+  color: var(--text-dark);
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+
+/* About Styles */
+#about{
+  padding: 4rem 2rem;
+  background-color: var(--background-light);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+#about h2{
+  font-family: 'Fugaz One', cursive;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+#about p{
+  max-width: 800px;
+  color: var(--text-dark);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+/* Footer Styles */
+footer{
+  background-color: var(--background-dark);
+  color: white;
+  text-align: center;
+  padding: 1rem 2rem;
+}
+#contact{
+  padding: 2rem;
+  background-color: var(--background-dark);
+  color: white;
+  text-align: center;
+}
+#contact h2{
+  font-family: 'Fugaz One', cursive;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+#contact form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#contact form input, #contact form textarea{
+  width: 300px;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border: none;
+  border-radius: 5px;
+}
+#contact form input[type="submit"]{
+  background: var(--accent-strong);
+  color: var(--text-light);
+  border-radius: 6px;
+  padding: 0.7rem 1.4rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn:hover,
+#contact form input[type="submit"]:hover{
+  background: var(--accent);
+  cursor: pointer;
+}
+#contact .social-links{
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+#contact .social-links a{
+  color: white;
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+#contact .social-links a:hover{
+  color: var(--accent-strong);
+}
+
+
+/* Start Project Section */
+#start-project {
+  background: var(--background-dark);
+  padding: 4rem 2rem;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+form select {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: none;
+  margin-top: 0.4rem;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text-light);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+form select option {
+  color: var(--text-dark);
+}
+
+.form-container {
+  background: var(--secondary);
+  padding: 2.5rem;
+  border-radius: 14px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  color: var(--text-light);
+}
+
+form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: none;
+  margin-top: 0.4rem;
+  background: #ffffff15;
+  color: var(--text-light);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+button[type="submit"],
+.form-container a {
+  margin-top: 1.5rem;
+  background: var(--accent-strong);
+  color: var(--text-light);
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+}
+
+.modal-content {
+  background: var(--secondary);
+  padding: 2rem;
+  border-radius: 12px;
+  color: var(--text-light);
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+  max-width: 400px;
+  width: 90%;
+}
+

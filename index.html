@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Portfolio Website</title>
+</head>
+<body>
+  <!-- Navigation Bar -->
+   <!-- This will have the image logo (also doubles as the home logo), with the middle being the navigation links (the navbar needs to be sticky to the top of the page)-->
+   <nav>
+    <div class="logo">
+      <a href="index.html">The Websmith Agency</a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="intake.html">Client Intake</a></li>
+    </ul>
+  </nav>
+  <!-- Hero Section -->
+   <!-- For the hero section, I want a main image with a button to move the user down to the packages section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>Welcome to The Websmith Agency</h1>
+      <p>We create professional websites that help <br />small businesses stand out online.</p>
+      <a href="#packages" class="btn">Explore Packages</a>
+    </div>
+  </section>
+  <!-- Package Section + Pricing-->
+  <section id="packages">
+    <h2>Our Packages</h2>
+    <div class="package" id="basic-pkg">
+      <h3>Starter Site</h3>
+      <p>Perfect for small businesses and startups. 
+        <span>(Delivery: 5-7 days)</span>
+      </p>
+      <ul>
+        <li>1-3 page custom website</li>
+        <li>Clean and Modern Design</li>
+        <li>Call/Text/Email Buttons</li>
+        <li>Basic SEO Setup</li>
+        <li>Digital Business Card</li>
+        <li>Support during development</li>
+      </ul>
+      <p class="price">$300 - $450</p>
+      <p class="maintenance">Maintenance: $25/month</p>
+      <a href="start-project.html?package=starter" class="select-btn">Select Package</a>
+    </div>
+    <div class="package" id="standard-pkg">
+      <div class="package-badge">Most Popular</div>
+      <h3>Business Growth Website</h3>
+      <p>Ideal for businesses that need a bit more.
+        <span>(Delivery: 7-14 days)</span>
+      </p>
+      <ul>
+        <li>Everything In Starter Site+</li>
+        <li>4-7 page custom website</li>
+        <li>Modern and Responsive Design</li>
+        <li>Google Business Profile Setup</li>
+        <li>Basic SEO + keyword placement for local search</li>
+        <li>Contact Form, Click to call, integrated socials</li>
+      </ul>
+      <p class="price">$600 - $850</p>
+      <p class="maintenance">Maintenance: $40/month</p>
+      <a href="start-project.html?package=business" class="select-btn">Select Package</a>
+    </div>
+    <div class="package" id="premium-pkg">
+      <h3>Premium Package</h3>
+      <p>Best for established businesses looking for a complete solution. 
+        <span>(Delivery: 14-21 days)</span>
+      </p>
+      <ul>
+        <li>Everything in Business Growth+</li>
+        <li>Full Brand Styling</li>
+        <li>Conversion-focused page layouts</li>
+        <li>On-page SEO Optimization</li>
+        <li>Blog Setup(Optional)</li>
+        <li>Google Analytics + Traffic Insights</li>
+        <li>Up to 4 revision rounds</li>
+      </ul>
+      <p class="price">$1,000 - $1,400</p>
+      <p class="maintenance">Maintenance: $60/month</p>
+      <a href="start-project.html?package=premium" class="select-btn">Select Package</a>
+    </div>
+  </section>
+  <!-- About Section -->
+  <section id="about">
+    <h2>About The Websmith Agency</h2>
+    <p>The Websmith Agency is dedicated to crafting beautiful, functional websites that help businesses thrive in the digital world. Our team of experienced designers and developers work closely with clients to understand their unique needs and deliver tailored solutions that drive results.</p>
+  </section>
+  <!-- Footer -->
+   <!-- have a small contact form inside here as well as links to my github, facebook, email, and phone number -->
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+      
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" required></textarea>
+      
+      <input type="submit" value="Send">
+    </form>
+    <!-- Social links with icons -->
+    <div class="social-links">
+      <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://facebook.com/yourusername" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="mailto:your-email@example.com"><i class="fas fa-envelope"></i></a>
+      <a href="tel:+1234567890"><i class="fas fa-phone"></i></a>
+    </div>
+  </footer>
+</body> 
+</html>

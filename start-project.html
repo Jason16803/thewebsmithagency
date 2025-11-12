@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start Your Project | The WebSmith Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="start-project">
+  <div class="form-container">
+    <h2>Start Your Website Project</h2>
+    <p>Fill out the details below and we'll reach out to confirm next steps.</p>
+
+    <form id="projectForm" action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+
+      <label>Full Name</label>
+      <input type="text" name="name" required>
+
+      <label>Business Name</label>
+      <input type="text" name="business" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Phone Number</label>
+      <input type="text" name="phone">
+
+      <label for="package">Which Package Are You Interested In?</label>
+      <select name="package" id="package" required>
+        <option value="starter">Starter Site</option>
+        <option value="business">Business Website</option>
+        <option value="premium">Premium Package</option>
+      </select>
+
+      <label>Briefly Describe Your Business or Website Needs</label>
+      <textarea name="details" required></textarea>
+
+      <button type="submit" class="btn">Submit</button>
+
+      <!-- FormSubmit Controls -->
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Website Project Inquiry - The WebSmith Agency">
+    </form>
+    <a href="index.html#packages" class="btn" style="display:block; text-align:center; margin-top:1.5rem;">
+      Back to Packages
+    </a>
+
+  </div>
+</section>
+
+<!-- Thank You Modal -->
+<div id="thankYouModal" class="modal">
+  <div class="modal-content">
+    <h2>Thank You!</h2>
+    <p>Your submission has been received. We'll contact you shortly.</p>
+
+    <a href="mailto:YOUR_EMAIL_HERE?subject=Project Follow-Up&body=Feel free to include any additional notes or files here." class="btn" style="margin-top:1rem;">
+      Add More Project Info
+    </a>
+
+    <a href="index.html" class="btn" style="margin-top:1rem;">
+      Return to Homepage
+    </a>
+  </div>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
